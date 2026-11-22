@@ -1,8 +1,8 @@
 #include "../hooks/BISPlayLayer.hpp"
 #include "../util/Settings.hpp"
 
-bool BISPlayLayer::init(GJGameLevel* level, bool useReplay, bool dontCreateObjects){
-    if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+bool BISPlayLayer::init(GJGameLevel* level, bool useReplay){
+    if (!PlayLayer::init(level, useReplay)) return false;
     if (!Settings::getModEnabled()) return true;
 
     schedule(schedule_selector(BISPlayLayer::myUpdate));

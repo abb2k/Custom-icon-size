@@ -13,7 +13,7 @@ class $modify(BISPlayLayer, PlayLayer){
         bool isFlippedP2;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects);
+    bool init(GJGameLevel* level, bool useReplay);
 
     void myUpdate(float d);
 };

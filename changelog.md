@@ -1,3 +1,6 @@
+# 1.0.10
+- updated for geode V6 beta
+
 # 1.0.9
 - updated for geode V5
 
